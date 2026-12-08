@@ -1,0 +1,9 @@
+<!ELEMENT catalogo (telefono+)>
+<!ELEMENT telefono (nombre, segmento, pantalla, memoria, bateria, precio)>
+<!ATTLIST telefono id ID #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT segmento (#PCDATA)>
+<!ELEMENT pantalla (#PCDATA)>
+<!ELEMENT memoria (#PCDATA)>
+<!ELEMENT bateria (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>

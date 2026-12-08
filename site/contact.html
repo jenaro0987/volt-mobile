@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compara teléfonos por pantalla, almacenamiento, batería y precio.">
+  <title>Contacto | Volt Mobile</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+    <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true"></span>Volt Mobile</a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="about.html">Nosotros</a>
+      <a href="catalog.html">Catálogo</a>
+      <a href="contact.html" aria-current="page">Contacto</a>
+    </nav>
+    </div>
+  </header>
+  <main id="contenido" class="shell">
+
+<div class="contact-layout">
+  <section class="intro">
+    <p class="eyebrow">Contacto</p>
+    <h1>Hablemos de tu próximo móvil<span>.</span></h1>
+    <p class="lead">Prueba el formulario con una consulta sobre la gama o el modelo que te interesa.</p>
+  </section>
+  <form id="contacto" aria-describedby="demo">
+    <h2>Tu consulta</h2>
+    <p id="demo">Formulario de demostración. Todos los campos son obligatorios.</p>
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="80">
+    <label for="correo">Correo electrónico</label>
+    <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="150">
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" rows="5" required minlength="10" maxlength="1000" aria-describedby="mensaje-ayuda"></textarea>
+    <small id="mensaje-ayuda">Escribe al menos 10 caracteres.</small>
+    <div class="form-actions"><button class="button" type="submit" disabled>Validar consulta</button></div>
+    <p id="estado" role="status"></p>
+    <noscript><p>Activa JavaScript para probar el formulario.</p></noscript>
+  </form>
+</div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout"><a class="brand" href="index.html">Volt Mobile</a><a href="#contenido">Volver arriba</a></div>
+  </footer>
+</body>
+</html>

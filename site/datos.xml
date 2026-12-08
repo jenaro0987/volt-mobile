@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo>
+  <telefono id="galaxy-a16"><nombre>Samsung Galaxy A16 5G</nombre><segmento>Esencial</segmento><pantalla>6,7″ Super AMOLED</pantalla><memoria>128 GB</memoria><bateria>5.000 mAh</bateria><precio>199</precio></telefono>
+  <telefono id="galaxy-a26"><nombre>Samsung Galaxy A26 5G</nombre><segmento>Esencial</segmento><pantalla>6,7″ Super AMOLED</pantalla><memoria>128 GB</memoria><bateria>5.000 mAh</bateria><precio>299</precio></telefono>
+  <telefono id="galaxy-a36"><nombre>Samsung Galaxy A36 5G</nombre><segmento>Equilibrio</segmento><pantalla>6,7″ Super AMOLED</pantalla><memoria>128 GB</memoria><bateria>5.000 mAh</bateria><precio>399</precio></telefono>
+  <telefono id="pixel-9a"><nombre>Google Pixel 9a</nombre><segmento>Equilibrio</segmento><pantalla>6,3″ OLED</pantalla><memoria>128 GB</memoria><bateria>5.100 mAh</bateria><precio>499</precio></telefono>
+  <telefono id="galaxy-s25"><nombre>Samsung Galaxy S25</nombre><segmento>Rendimiento</segmento><pantalla>6,2″ Dynamic AMOLED 2X</pantalla><memoria>128 GB</memoria><bateria>4.000 mAh</bateria><precio>799</precio></telefono>
+  <telefono id="galaxy-s25-ultra"><nombre>Samsung Galaxy S25 Ultra</nombre><segmento>Rendimiento</segmento><pantalla>6,9″ Dynamic AMOLED 2X</pantalla><memoria>256 GB</memoria><bateria>5.000 mAh</bateria><precio>1299</precio></telefono>
+</catalogo>
